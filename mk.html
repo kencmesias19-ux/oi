@@ -1,0 +1,47 @@
+
+</head>
+<body>
+
+    <h2>7. Dijkstra's Algorithm</h2>
+    <ol>
+        <li>Initialize distances from source to all vertices as infinity</li>
+        <li>Set distance to source = 0</li>
+        <li>Use priority queue to select vertex with minimum distance</li>
+        <li>Update distances of adjacent vertices</li>
+        <li>Repeat until all vertices processed</li>
+    </ol>
+
+    <h2>8. Depth First Search (DFS)</h2>
+    <ol>
+        <li>Start at a node, mark as visited</li>
+        <li>For each adjacent node not visited, recursively DFS</li>
+    </ol>
+
+    <h2>9. Breadth First Search (BFS)</h2>
+    <ol>
+        <li>Start at a node, enqueue it</li>
+        <li>While queue not empty:</li>
+        <ol type="a">
+            <li>Dequeue node, visit it</li>
+            <li>Enqueue all adjacent unvisited nodes</li>
+        </ol>
+    </ol>
+
+    <h2>10. Floyd-Warshall Algorithm</h2>
+    <ol>
+        <li>Initialize distance matrix</li>
+        <li>For each vertex k:</li>
+        <ol type="a">
+            <li>For each vertex i:</li>
+            <ol type="i">
+                <li>For each vertex j:</li>
+                <ol type="1">
+                    <li>If dist[i][k] + dist[k][j] &lt; dist[i][j]:</li>
+                    <li>dist[i][j] = dist[i][k] + dist[k][j]</li>
+                </ol>
+            </ol>
+        </ol>
+    </ol>
+
+</body>
+</html>
